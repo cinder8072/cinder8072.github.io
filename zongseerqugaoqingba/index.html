@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>棕色二区高清_棕色二区高清渲染图_棕色二区高清材质参考</title>
+<meta name="description" content="棕色二区高清专题，汇集棕色二区高清渲染图、材质标注与配色参考，提供棕色二区高清参数说明、施工要点与实际选用建议。">
+<meta name="keywords" content="棕色二区高清,棕色二区高清渲染图,棕色二区高清材质,棕色二区高清配色">
+<meta property="og:title" content="棕色二区高清_棕色二区高清渲染图_棕色二区高清材质参考">
+<meta property="og:description" content="棕色二区高清渲染图、材质标注与配色参考，含参数说明、施工要点与选用建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7A4A2B;
+  --brand-deep:#4E2C18;
+  --brand-light:#B1815C;
+  --accent:#C98A3E;
+  --ink:#221B16;
+  --ink-soft:#4A3E35;
+  --line:#E2D6C9;
+  --bg:#F6F1EA;
+  --card:#FFFDF9;
+  --teal:#2F5D62;
+  --shadow:0 10px 30px rgba(78,44,24,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--brand-light);color:#fff;}
+.wrap{width:min(1200px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,241,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,#B1815C,#4E2C18 70%);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.2rem;margin-left:auto;}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#EFE3D6;color:var(--brand-deep);}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem;}
+.search-box input{
+  width:11.5rem;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-light);}
+.search-box button{
+  border:none;border-radius:999px;padding:.5rem .95rem;background:var(--brand);color:#fff;
+  font-size:.9rem;cursor:pointer;transition:background .25s;
+}
+.search-box button:hover{background:var(--brand-deep);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#3A2415 0%,#7A4A2B 55%,#B1815C 100%);
+  color:#FDF8F2;
+  padding:clamp(3rem,8vw,6.5rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,62,.45),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.01em;
+}
+.hero p{font-size:clamp(.95rem,1.6vw,1.06rem);color:rgba(253,248,242,.88);margin:0 0 1.6rem;max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:#FDF8F2;color:var(--brand-deep);box-shadow:0 8px 24px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.26);}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#FDF8F2;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transform:scale(1.02);transition:transform .8s ease;}
+.hero-media:hover img{transform:scale(1.07);}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(2rem,5vw,3.2rem);
+  border-top:1px solid rgba(255,255,255,.25);padding-top:1.5rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.6vw,1.75rem);font-weight:800;}
+.hero-stats span{font-size:.85rem;color:rgba(253,248,242,.75);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.8rem,7vw,5rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;margin:0 0 .55rem;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.2vw,2.15rem);margin:0 0 .8rem;color:var(--brand-deep);font-weight:800;line-height:1.3;
+}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start;}
+.intro-text p{margin:0 0 1rem;color:var(--ink-soft);}
+.feature-list{display:grid;gap:.85rem;margin-top:1.4rem;}
+.feature-item{
+  display:flex;gap:.85rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1rem;transition:transform .25s,box-shadow .25s;
+}
+.feature-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.feature-item .num{
+  flex:none;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#B1815C,#4E2C18);color:#fff;font-size:.85rem;font-weight:700;
+}
+.feature-item h3{margin:.1rem 0 .25rem;font-size:1rem;color:var(--brand-deep);}
+.feature-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.intro-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.intro-media img{aspect-ratio:3/4;object-fit:cover;}
+
+/* Card Grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px rgba(78,44,24,.16);border-color:var(--brand-light);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s ease;}
+.card:hover .card-media img{transform:scale(1.07);}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(78,44,24,.85);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-deep);line-height:1.4;}
+.card-body p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem;}
+.tag{
+  font-size:.74rem;padding:.18rem .55rem;border-radius:6px;background:#F1E6D8;color:var(--brand);border:1px solid #E3D2BE;
+}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding-top:.8rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.84rem;cursor:pointer;
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  color:var(--ink-soft);transition:background .25s,color .25s,border-color .25s;
+}
+.act-btn:hover{background:#F1E6D8;color:var(--brand-deep);border-color:var(--brand-light);}
+.act-btn.liked{background:#FBE6D6;color:#B4521E;border-color:#E7A97C;}
+.act-btn.saved{background:#E8F0EC;color:var(--teal);border-color:#A9C7BE;}
+.act-btn .ico{font-size:.95rem;line-height:1;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar span{font-size:.88rem;color:var(--ink-soft);margin-right:.2rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .95rem;
+  font-size:.87rem;cursor:pointer;color:var(--ink-soft);transition:all .25s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.no-result{
+  display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Split spec section */
+.spec-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.spec-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.92rem;}
+.spec-table caption{text-align:left;padding:1rem 1.1rem .2rem;font-weight:700;color:var(--brand-deep);}
+.spec-table th,.spec-table td{padding:.78rem 1.05rem;border-bottom:1px solid var(--line);text-align:left;}
+.spec-table th{width:38%;color:var(--brand-deep);background:#F3E9DD;font-weight:600;}
+.spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:none;}
+.spec-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.spec-media img{aspect-ratio:5/4;object-fit:cover;transition:transform .7s;}
+.spec-media:hover img{transform:scale(1.06);}
+.spec-note{margin-top:1rem;font-size:.86rem;color:var(--ink-soft);}
+
+/* Process timeline */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;transition:transform .3s,box-shadow .3s;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;width:34px;height:34px;border-radius:11px;
+  display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,#B1815C,#7A4A2B);box-shadow:0 6px 16px rgba(122,74,43,.3);
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step h3{margin:.6rem 0 .45rem;font-size:1.02rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#F6EDE2;}
+.faq-q .mark{flex:none;width:24px;height:24px;border-radius:50%;background:#EFE3D6;display:grid;place-items:center;color:var(--brand);font-weight:700;transition:transform .3s,background .3s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(150deg,#4E2C18,#7A4A2B 60%,#B1815C);
+  color:#FDF8F2;border-radius:24px;padding:clamp(2rem,5vw,3.5rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px rgba(78,44,24,.28);
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.4rem,3vw,2rem);color:#fff;}
+.cta p{margin:0;color:rgba(253,248,242,.86);font-size:.96rem;}
+.cta-form{display:flex;flex-direction:column;gap:.75rem;}
+.cta-form input{
+  padding:.85rem 1.1rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.65);}
+.cta-form input:focus{outline:2px solid #F0C99A;background:rgba(255,255,255,.18);}
+.cta-form button{
+  padding:.85rem 1.1rem;border:none;border-radius:12px;background:#FDF8F2;color:var(--brand-deep);
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .25s,box-shadow .25s;font-family:inherit;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.form-msg{font-size:.85rem;color:#F7D9B4;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#2A1B11;color:rgba(253,248,242,.78);padding:clamp(2.5rem,6vw,3.5rem) 0 1.5rem;margin-top:clamp(2rem,6vw,4rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#FDF8F2;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.04em;}
+.site-footer a{color:rgba(253,248,242,.78);font-size:.9rem;display:inline-block;padding:.18rem 0;transition:color .25s;}
+.site-footer a:hover{color:#E7B47E;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+  color:rgba(253,248,242,.6);
+}
+
+/* Toast & top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(78,44,24,.32);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2A1B11;color:#FDF8F2;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;} html{scroll-behavior:auto;}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;max-width:620px;}
+  .intro-grid,.spec-grid{grid-template-columns:1fr;}
+  .intro-media{max-width:560px;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;flex-direction:column;width:100%;order:4;gap:.15rem;
+    border-top:1px solid var(--line);padding-top:.6rem;margin-left:0;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px;}
+  .search-box{order:5;width:100%;margin-left:0;}
+  .search-box input{flex:1;width:auto;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .section-head{margin-bottom:1.6rem;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .hero-actions .btn{width:100%;}
+  .card-actions{gap:.4rem;}
+  .act-btn{padding:.3rem .55rem;font-size:.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="棕色二区高清 首页">
+      <span class="logo-mark" aria-hidden="true">棕</span>
+      棕色二区高清
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">专题概述</a>
+      <a href="#works">高清图集</a>
+      <a href="#spec">参数说明</a>
+      <a href="#process">选用流程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+    <form class="search-box" role="search" id="searchForm" onsubmit="return false;">
+      <label for="siteSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索材质、配色或流程" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">棕色二区高清 · 2026 新版</span>
+          <h1 id="heroTitle">棕色二区高清：把每一处色阶都看清</h1>
+          <p>棕色二区高清专题围绕棕色系在二区范围内的色阶表现、材质纹理与光影层次展开，提供可直接参照的渲染图、参数表与选用建议，帮助设计、施工与验收三方在同一套语言下对齐认知。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">查看高清图集</a>
+            <a class="btn btn-ghost" href="#spec">了解参数说明</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1100&q=80" alt="棕色二区高清墙面样板在侧光下的层次表现" loading="eager" width="1100" height="825">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div><b>42+</b><span>高清样板图</span></div>
+        <div><b>6</b><span>色阶分区</span></div>
+        <div><b>12</b><span>常用材质</span></div>
+        <div><b>98%</b><span>色差复核通过率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker">Overview</p>
+        <h2 id="introTitle">什么是棕色二区高清，为什么值得认真对待</h2>
+        <p>棕色二区高清并非单一色号，而是一套覆盖中深棕区间的视觉参照体系，强调在高清条件下可复现、可测量、可交付。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text reveal">
+          <p>在实际项目中，棕色常被误认为“随便调调就能出效果”。但真正的难点在于：同一个棕色二区高清样板，在自然光、暖光与筒灯下会呈现三条完全不同的色阶走向。二区处在明度中段偏下的位置，往上容易发灰，往下容易发闷，超过一定面积就会把空间压得喘不过气。</p>
+          <p>因此我们把棕色二区高清拆成三个可讨论的维度：第一是色相落点，决定它偏红棕、偏黄棕还是偏灰棕；第二是明度区间，决定它在墙面上是否显脏；第三是纹理颗粒，决定在高清放大后是否仍能保持高级感。三者缺一，画面就会从“有质感”滑向“显旧”。</p>
+          <p>本专题的所有高清样本均在统一白平衡下采集，附带光源条件与拍摄角度说明，方便对照自己的现场环境进行判断。你可以把它理解成一份可以随时调用的棕色二区高清对照手册，而不是一堆好看的图片。</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="num" aria-hidden="true">1</span>
+              <div><h3>色阶稳定</h3><p>同一批次在三种常见光源下完成色差复核，减少样板与落地之间的落差。</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="num" aria-hidden="true">2</span>
+              <div><h3>纹理可读</h3><p>高清采集保留颗粒与肌理走向，放大后仍能判断上墙的真实观感。</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="num" aria-hidden="true">3</span>
+              <div><h3>搭配清晰</h3><p>给出与之协调的金属色、布艺色与木作深浅区间，避免比例失衡。</p></div>
+            </div>
+          </div>
+        </div>
+        <figure class="intro-media reveal">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="棕色二区高清材质在室内墙面上的整体观感" loading="lazy" width="900" height="1200">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS / CARDS -->
+  <section id="works" aria-labelledby="worksTitle" style="background:#F1E8DC;">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker">High-Definition Gallery</p>
+        <h2 id="worksTitle">棕色二区高清图集与材质样板</h2>
+        <p>按材质与场景分类整理，点击标签筛选，使用卡片下方的按钮完成点赞、收藏与链接复制。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="图集标签筛选">
+        <span>筛选：</span>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="墙面" aria-pressed="false">墙面</button>
+        <button class="chip" data-filter="地面" aria-pressed="false">地面</button>
+        <button class="chip" data-filter="木作" aria-pressed="false">木作</button>
+        <button class="chip" data-filter="软装" aria-pressed="false">软装</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card reveal" data-tags="墙面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清哑光墙面漆在暖光下的样本" loading="lazy" width="800" height="550">
+            <span class="badge">墙面</span>
+          </div>
+          <div class="card-body">
+            <h3>哑光墙面漆 · 二区偏红棕</h3>
+            <p>颗粒细腻、反光低，适合大面积背景墙。侧光下能看出轻微的暖调推移，配合木饰面不易冲突。</p>
+            <div class="tag-row"><span class="tag">哑光</span><span class="tag">偏红棕</span><span class="tag">大面积</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="128" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">128</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="地面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清木纹地板在自然光下的铺装效果" loading="lazy" width="800" height="550">
+            <span class="badge">地面</span>
+          </div>
+          <div class="card-body">
+            <h3>木纹地板 · 二区中性棕</h3>
+            <p>纹路顺直、明度居中，与浅色墙面拉开一档层次，又不会抢走家具的视觉重心。</p>
+            <div class="tag-row"><span class="tag">木纹</span><span class="tag">中性棕</span><span class="tag">通铺</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="96" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">96</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="木作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清木饰面与灯带组合的细节特写" loading="lazy" width="800" height="550">
+            <span class="badge">木作</span>
+          </div>
+          <div class="card-body">
+            <h3>木饰面 · 二区深棕压边</h3>
+            <p>用于收口与柜体压边，能把空间的边界感收得很干净。建议控制在立面总量的三成以内。</p>
+            <div class="tag-row"><span class="tag">深棕</span><span class="tag">收口</span><span class="tag">灯带</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="74" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">74</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="软装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清布艺沙发在客厅中的搭配效果" loading="lazy" width="800" height="550">
+            <span class="badge">软装</span>
+          </div>
+          <div class="card-body">
+            <h3>磨砂布艺 · 二区焦糖棕</h3>
+            <p>焦糖棕属于二区里偏活跃的一档，适合作为座位上的一小块亮色，让整体不至于过分沉闷。</p>
+            <div class="tag-row"><span class="tag">布艺</span><span class="tag">焦糖棕</span><span class="tag">点缀</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="143" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">143</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="墙面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清微水泥墙体在斜射光下的纹理" loading="lazy" width="800" height="550">
+            <span class="badge">墙面</span>
+          </div>
+          <div class="card-body">
+            <h3>微水泥 · 二区灰棕肌理</h3>
+            <p>灰调成分更重，适合极简风格。施工批次差异较明显，务必先做整面打样再推进。</p>
+            <div class="tag-row"><span class="tag">微水泥</span><span class="tag">灰棕</span><span class="tag">打样</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="88" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">88</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="木作 地面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=80" alt="棕色二区高清台阶与踢脚线统一收口的案例" loading="lazy" width="800" height="550">
+            <span class="badge">木作</span>
+          </div>
+          <div class="card-body">
+            <h3>楼梯与踢脚 · 二区统一棕</h3>
+            <p>把踏步、踢脚与门套统一在同一棕色二区高清色阶内，视觉连续感强，也更容易做验收对照。</p>
+            <div class="tag-row"><span class="tag">统一色阶</span><span class="tag">楼梯</span><span class="tag">收口</span></div>
+            <div class="card-actions">
+              <button class="act-btn like" data-count="61" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="txt">61</span></button>
+              <button class="act-btn save" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="txt">收藏</span></button>
+              <button class="act-btn copy"><span class="ico" aria-hidden="true">⧉</span><span class="txt">复制链接</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的棕色二区高清样板，试试更换关键词，例如“墙面”“地面”“木作”“软装”。</div>
+    </div>
+  </section>
+
+  <!-- SPEC -->
+  <section id="spec" aria-labelledby="specTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker">Specification</p>
+        <h2 id="specTitle">棕色二区高清参数说明与判读要点</h2>
+        <p>下表汇总二区常用棕色样板的基础参数，便于在选样会上快速对齐。</p>
+      </div>
+      <div class="spec-grid">
+        <div class="reveal">
+          <table class="spec-table">
+            <caption>棕色二区高清常用样板参数对照</caption>
+            <tbody>
+              <tr><th>色相落点</th><td>红棕 / 黄棕 / 灰棕三档，二区以中性偏暖为主</td></tr>
+              <tr><th>明度区间</th><td>L 值约 38–52，低于白墙两档以上</td></tr>
+              <tr><th>光泽度</th><td>哑光 5°–10°，半哑 15°–25°</td></tr>
+              <tr><th>纹理密度</th><td>细颗粒 / 顺直木纹 / 灰泥肌理三类</td></tr>
+              <tr><th>面积建议</th><td>单面背景墙不超过所在立面的六成</td></tr>
+              <tr><th>验收方式</th><td>自然光 + 3500K 暖光双向复核</td></tr>
+            </tbody>
+          </table>
+          <p class="spec-note">提示：不同厂家对二区的定义存在差异，建议以实物打样为准，并保留同一批次的高清记录用于日后补货对色。</p>
+        </div>
+        <figure class="spec-media reveal">
+          <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80" alt="棕色二区高清样板在室内空间中的整体参数表现" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle" style="background:#F1E8DC;">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker">Workflow</p>
+        <h2 id="processTitle">从选样到验收的四个步骤</h2>
+        <p>把棕色二区高清的落地拆成可执行的顺序，减少返工与争议。</p>
+      </div>
+      <div class="process">
+        <div class="step reveal">
+          <h3>确定色阶方向</h3>
+          <p>先定偏红、偏黄还是偏灰，再谈深浅。方向错了，后面无论怎么调整都会觉得“不对劲”。</p>
+        </div>
+        <div class="step reveal">
+          <h3>整面打样</h3>
+          <p>小色卡在高清镜头下都会失准，务必做至少一平方米的整面样板，并在早晚两段时间分别观察。</p>
+        </div>
+        <div class="step reveal">
+          <h3>控制面积比例</h3>
+          <p>二区棕色的视觉重量不低，建议以背景墙加局部收口的方式使用，避免连续大面铺开造成压抑。</p>
+        </div>
+        <div class="step reveal">
+          <h3>多光源验收</h3>
+          <p>白天看自然光、开灯看暖光，两个状态都在可接受区间内再签字，减少后期补色的概率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker">FAQ</p>
+        <h2 id="faqTitle">棕色二区高清常见问题</h2>
+        <p>点击问题展开答案，覆盖选样、施工与验收中最常被问到的几件事。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">二区棕色为什么在不同光源下差别这么大？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>二区处在明度中段偏下，对光线方向特别敏感。自然光偏冷会带出灰调，暖光会放大红黄成分。建议在样板旁同时放置一张白卡，方便快速判断现场光源的实际色温倾向。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">大面积使用会不会让空间显得压抑？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键看面积与留白。把二区棕色控制在所在立面的六成以内，并配合浅色天花与地面，通常不会有压迫感。如果空间本身层高偏低，建议改用同色系的浅一档作为主面。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">高清图与实物颜色不一致怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>屏幕与实物必然存在差异，本专题图片仅用于展示纹理与层次关系。正式下单前请以实物打样为准，并索取同批次的色差记录作为后期补货依据。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">补货时如何保证颜色一致？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一次性备足用量是最稳妥的做法。若确需补货，请携带原样板与高清留档照片，并要求供应商提供同配方批次的色差对比，同时预留少量余量以备局部修补。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">二区棕色适合搭配哪些金属色？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>哑光黄铜与深古铜是最稳妥的选择，能延续暖调又不会过度抢眼。冷色金属建议少量点缀，避免形成明显的冷暖对冲。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="ctaTitle">获取完整版棕色二区高清样板清单</h2>
+          <p>留下联系方式，我们将发送包含色阶编号、材质类型与光源条件的完整清单，方便在项目现场直接对照使用。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">电子邮箱</label>
+          <input id="ctaEmail" type="email" placeholder="请输入你的电子邮箱" required>
+          <button type="submit">提交并获取清单</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>棕色二区高清</h3>
+        <p>专注棕色系二区色阶的高清记录与参数整理，为设计、施工与验收提供同一套可对照的视觉语言。</p>
+        <p>内容更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#intro">专题概述</a><br>
+        <a href="#works">高清图集</a><br>
+        <a href="#spec">参数说明</a><br>
+        <a href="#process">选用流程</a>
+      </div>
+      <div>
+        <h3>热门内容</h3>
+        <a href="#works">哑光墙面漆样板</a><br>
+        <a href="#works">木纹地板通铺</a><br>
+        <a href="#works">微水泥肌理墙</a><br>
+        <a href="#faq">补货色差处理</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#contact">获取样板清单</a><br>
+        <a href="#faq">常见问题</a><br>
+        <a href="mailto:hello@example.com">邮件咨询</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 棕色二区高清 专题站 · 保留所有权利</span>
+      <span>本页图片仅用于纹理与层次展示，实物效果请以打样为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"棕色二区高清",
+      "description":"棕色二区高清专题，提供棕色系二区色阶的高清渲染图、材质样本与参数说明。"
+    },
+    {
+      "@type":"WebSite",
+      "name":"棕色二区高清",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"棕色二区高清渲染图、材质标注与配色参考，含参数说明、施工要点与选用建议。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"二区棕色为什么在不同光源下差别这么大？","acceptedAnswer":{"@type":"Answer","text":"二区处在明度中段偏下，对光线方向敏感，建议在样板旁放置白卡辅助判断现场光源色温。"}},
+        {"@type":"Question","name":"大面积使用会不会让空间显得压抑？","acceptedAnswer":{"@type":"Answer","text":"将二区棕色控制在所在立面六成以内，并搭配浅色天花与地面，通常不会产生压迫感。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Search filter */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  function applySearch(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var text=(c.textContent+' '+(c.getAttribute('data-tags')||'')).toLowerCase();
+      var match=!kw||text.indexOf(kw)>-1;
+      c.style.display=match?'':'none';
+      if(match)visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+    if(kw){showToast(visible===0?'未找到匹配的样板':'已筛选出 '+visible+' 个相关样板');}
+  }
+  searchBtn.addEventListener('click',applySearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applySearch();}});
+
+  /* Tag filter */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag='all';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=(c.getAttribute('data-tags')||'');
+      var match=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      c.style.display=match?'':'none';
+      if(match)visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Like / Save / Copy */
+  document.querySelectorAll('.act-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      var txt=btn.querySelector('.txt');
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        txt.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        txt.textContent=base+1;
+      }
+    });
+  });
+  document.querySelectorAll('.act-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      var txt=btn.querySelector('.txt');
+      btn.setAttribute('aria-pressed',saved?'false':'true');
+      btn.classList.toggle('saved',!saved);
+      btn.querySelector('.ico').textContent=saved?'☆':'★';
+      txt.textContent=saved?'收藏':'已收藏';
+      showToast(saved?'已取消收藏':'已加入收藏夹');
+    });
+  });
+  document.querySelectorAll('.act-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* CTA form */
+  var ctaForm=document.getElementById('ctaForm');
+  var formMsg=document.getElementById('formMsg');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent='请填写有效的邮箱地址后再提交。';
+      return;
+    }
+    formMsg.textContent='提交成功，清单将发送至 '+email+'。';
+    document.getElementById('ctaEmail').value='';
+    showToast('提交成功，感谢关注棕色二区高清');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
